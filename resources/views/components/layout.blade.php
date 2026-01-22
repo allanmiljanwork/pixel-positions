@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Pixel positions</title>
-    @vite(['resources/js/app.js', 'resources/css/app.css'])
+  @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
 <body class="bg-black text-white">
@@ -19,7 +19,7 @@
                 </a>
             </div>
 
-            <div class="space-x-6 font-bold">
+            <div class="space-x-6 font-semibold">
                 <a href="#">Jobs</a>
                 <a href="#">Careers</a>
                 <a href="#">Salaries</a>
@@ -37,5 +37,4 @@
     </div>
 
 </body>
-
 </html>
