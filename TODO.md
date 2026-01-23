@@ -1,0 +1,1 @@
+make it so user can delete their jobs, or add a timer that runs out the job listing. Add pagination
